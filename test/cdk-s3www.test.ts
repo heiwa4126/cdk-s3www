@@ -1,3 +1,5 @@
+const { test } = require('node:test');
+
 // import * as cdk from 'aws-cdk-lib';
 // import { Template } from 'aws-cdk-lib/assertions';
 // import * as CdkS3Www from '../lib/cdk-s3www-stack';
