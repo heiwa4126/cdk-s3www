@@ -16,7 +16,8 @@
 		"deploy": "NPM_CONFIG_LOGLEVEL=error cdk deploy --outputs-file outputs.tmp.json",
 		"deploy:hotswap": "NPM_CONFIG_LOGLEVEL=error cdk deploy --hotswap --outputs-file outputs.tmp.json",
 		"diff": "NPM_CONFIG_LOGLEVEL=error cdk diff",
-		"destroy": "NPM_CONFIG_LOGLEVEL=error cdk destroy"
+		"destroy": "NPM_CONFIG_LOGLEVEL=error cdk destroy",
+		"lint-tsc": "tsc --noEmit"
 	},
 	"dependencies": {
 		"aws-cdk-lib": "2.278.0",
